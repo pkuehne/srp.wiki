@@ -1,6 +1,5 @@
 # Landing page
-_Very barebones of course, needs the logo, a background, etc_
-
+_A little empty, but it's all we really need_
 ![](https://github.com/pkuehne/srp/blob/master/screenshots/srp-sign_in.png)
 
 # Review losses:
